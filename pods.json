@@ -7,5 +7,13 @@
      {"name": "api", "restartCount": 14,
       "state": {"waiting": {"reason": "CrashLoopBackOff"}}}]}},
   {"metadata": {"name": "job-1", "namespace": "batch"},
-   "status": {"phase": "Pending"}}
+   "status": {"phase": "Pending"}},
+  {"metadata": {"name": "web-2", "namespace": "shop"},
+   "status": {"phase": "Pending", "containerStatuses": [
+     {"name": "web", "restartCount": 0,
+      "state": {"waiting": {"reason": "ImagePullBackOff"}}}]}},
+  {"metadata": {"name": "migrate-1", "namespace": "batch"},
+   "status": {"phase": "Succeeded", "containerStatuses": [
+     {"name": "migrate", "restartCount": 0,
+      "state": {"terminated": {"reason": "Completed"}}}]}}
 ]}
